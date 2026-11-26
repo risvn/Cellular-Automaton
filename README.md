@@ -1,8 +1,8 @@
+Conway’s Game of Life
 <p align="center">
   <img src="conways_game_of_life/screenshots/gol.gif" alt="Demo animation" width="1200"/>
 </p>
 
-Conway’s Game of Life
 =====================
 
 Conway’s Game of Life is a famous computer simulation created by mathematician John Conway in 1970. 
